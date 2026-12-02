@@ -36,3 +36,10 @@
 #     Старт!
 
 # Решение
+timer = int(input("Секунд до старта: "))
+while True:
+    if timer == 0:
+        break
+    print(timer)
+    timer = timer - 1
+print("Старт!")
