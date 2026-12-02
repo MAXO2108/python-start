@@ -46,3 +46,15 @@
 #     Средний балл: 4.50
 
 # Решение
+counter1 = 0
+counter2 = 0
+while True:
+    score = int(input("Оценка (0 — конец): "))
+    if score == 0:
+        break
+    counter1 = score + counter1
+    counter2 = counter2 + 1
+if counter2 == 0:
+    print("Оценок нет")
+else:
+    print(f"Средний балл: {counter1 / counter2:.2f}")

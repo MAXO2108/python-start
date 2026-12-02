@@ -35,3 +35,10 @@
 #     Всего шагов: 12000
 
 # Решение
+counter = 0
+while True:
+    steb = int(input("Шаги за день (0 — конец): "))
+    if steb == 0:
+        break
+    counter = steb + counter
+print(f"Всего шагов: {counter}")

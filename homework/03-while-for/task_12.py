@@ -28,3 +28,11 @@
 #     Слов: 0
 
 # Решение
+n = input("Фраза: ")
+counter = 0
+for slovo in n:
+    if slovo == " ":
+        counter = counter + 1
+if n != "":
+    counter = counter + 1
+print(f"Слов: {counter}")
