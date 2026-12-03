@@ -32,3 +32,11 @@
 #   Товаров: 1
 
 # Решение
+cust = []
+while True:
+    prod = input()
+    if prod == "хватит":
+        break
+    cust.append(prod)
+print(cust)
+print(f"Товаров: {len(cust)}")

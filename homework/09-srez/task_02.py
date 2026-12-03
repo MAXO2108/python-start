@@ -24,3 +24,10 @@
 #   Цвет: WHT
 
 # Решение
+text = input()
+vid = text[0:2]
+numm = text[3:7]
+color = text[-3:]
+print(f"Вид: {vid}")
+print(f"Номер: {numm}")
+print(f"Цвет: {color}")

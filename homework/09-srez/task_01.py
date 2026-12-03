@@ -26,3 +26,8 @@
 #   29.02.2024
 
 # Решение
+text = input()
+year = text[0:4]
+month = text[4:6]
+day = text[-2:]
+print(f"{day}.{month}.{year}")

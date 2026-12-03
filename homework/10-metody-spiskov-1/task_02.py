@@ -20,3 +20,7 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+ozon = [1041, 1042, 1043]
+zakaz = int(input())
+ozon.insert(0, zakaz)
+print(ozon)
