@@ -32,3 +32,8 @@
 #   [9, 7, 5, 3]
 
 # Решение
+numbers = []
+for i in range(7):
+    zakaz = int(input())
+    numbers.append(zakaz)
+print(numbers[0::2])

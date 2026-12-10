@@ -33,3 +33,9 @@
 #   Баланс: 250
 
 # Решение
+ost = int(input())
+mount = int(input())
+for i in range(mount):
+    operation = int(input())
+    ost = ost + operation
+print(f"Баланс: {ost}")

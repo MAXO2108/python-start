@@ -5,6 +5,17 @@
 #
 # Подсказка: Число просроченных — это сумма списка из True и False. Долю получите делением на общее количество.
 #
+counter = 0
+mount = int(input())
+for i in range(mount):
+    days = int(input())
+    if days > 0:
+        counter = counter + 1
+if mount > 0:
+    print(f"Просрочено: {100 * (counter / mount):.2f}%")
+else:
+    print("Доставок нет")
+
 # Примеры для проверки
 #
 # Пример 1

@@ -30,3 +30,9 @@
 #   Итого: 0
 
 # Решение
+counter = 0
+mount = int(input())
+for i in range(mount):
+    pricer = int(input())
+    counter = counter + pricer
+print(f"Итого: {counter}")

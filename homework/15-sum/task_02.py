@@ -31,3 +31,14 @@
 #   Чеков нет
 
 # Решение
+counter = 0
+counter2 = 0
+mount = int(input())
+for i in range(mount):
+    summ = int(input())
+    counter = counter + summ
+    counter2 = counter2 + 1
+if mount >= 1:
+    print(f"Средний чек: {counter / counter2:.2f}")
+else:
+    print("Чеков нет")

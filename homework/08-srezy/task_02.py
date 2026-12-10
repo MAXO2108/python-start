@@ -30,3 +30,8 @@
 #   [1, 1]
 
 # Решение
+numbers = []
+for i in range(6):
+    zakaz = int(input())
+    numbers.append(zakaz)
+print(numbers[-2:])

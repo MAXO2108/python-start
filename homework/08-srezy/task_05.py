@@ -22,3 +22,8 @@
 #   Номер: 0001
 
 # Решение
+art = input()
+year = art[4:8]
+numbers = art[9:]
+print(f"Год: {year}")
+print(f"Номер: {numbers}")

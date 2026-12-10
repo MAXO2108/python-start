@@ -26,3 +26,5 @@
 #   
 
 # Решение
+vvod = input()
+print(vvod[::-1])
