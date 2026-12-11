@@ -25,3 +25,10 @@
 #   [70]
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    begun = int(input())
+    art.append(begun)
+art.sort()
+print(art)

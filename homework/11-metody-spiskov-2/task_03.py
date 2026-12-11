@@ -33,3 +33,10 @@
 #   Троек: 0
 
 # Решение
+counter = 0
+mount = int(input())
+for i in range(mount):
+    mark = int(input())
+    if mark == 3:
+        counter = counter + 1
+print(f"Троек: {counter}")

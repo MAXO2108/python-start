@@ -32,3 +32,9 @@
 #   []
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    chis = int(input())
+    art.append(chis)
+print(sorted(art))

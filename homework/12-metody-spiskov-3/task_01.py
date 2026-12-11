@@ -32,3 +32,9 @@
 #   Рабочий день
 
 # Решение
+art = [1, 2, 3, 4, 5, 6, 7, 8]
+days = int(input())
+if days in art:
+    print("Праздник")
+else:
+    print("Рабочий день")

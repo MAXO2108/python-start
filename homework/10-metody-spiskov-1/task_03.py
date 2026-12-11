@@ -29,3 +29,9 @@
 #   [101, 102, 103, 999]
 
 # Решение
+art = [101, 102, 103]
+mount = int(input())
+for i in range(mount):
+    zakaz = int(input())
+    art.append(zakaz)
+print(art)

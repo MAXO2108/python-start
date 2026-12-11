@@ -28,3 +28,11 @@
 #   Позиция: 1
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    tov = input()
+    art.append(tov)
+tov2 = input()
+position = art.index(tov2) + 1
+print(f"Позиция: {position}")

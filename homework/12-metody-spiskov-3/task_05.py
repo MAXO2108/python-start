@@ -34,3 +34,16 @@
 #   Заказы совпадают
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    cikl1 = input()
+    art.append(cikl1)
+art2 = []
+for i in range(mount):
+    cikl1 = input()
+    art2.append(cikl1)
+if art == art2:
+    print("Заказы совпадают")
+else:
+    print("Заказы разные")

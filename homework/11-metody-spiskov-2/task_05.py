@@ -24,3 +24,12 @@
 #   []
 
 # Решение
+art = []
+while True:
+    tovar = input()
+    if tovar == "конец":
+        break
+    art.append(tovar)
+print(art)
+art.clear()
+print(art)

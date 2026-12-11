@@ -24,3 +24,10 @@
 #   []
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    pricer = input()
+    art.append(pricer)
+del art[-1]
+print(art)

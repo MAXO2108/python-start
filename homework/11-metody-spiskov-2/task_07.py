@@ -30,3 +30,11 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    optic = int(input())
+    art.append(optic)
+top3 = sorted(art, reverse=True)[0:3]
+print(f"Лучшие: {top3}")
+print(f"Исходный: {art}")

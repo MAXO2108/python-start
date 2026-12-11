@@ -20,3 +20,9 @@
 #   Доступ закрыт
 
 # Решение
+art = ["admin", "olga", "ivan"]
+days = input()
+if days not in art:
+    print("Доступ закрыт")
+else:
+    print("Добро пожаловать")

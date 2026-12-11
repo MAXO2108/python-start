@@ -26,3 +26,11 @@
 #   []
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    slovo = input()
+    art.append(slovo)
+delete = art.pop()
+print(f"Убран: {delete}")
+print(art)
