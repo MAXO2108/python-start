@@ -33,3 +33,10 @@
 #   Сумма чётных: 0
 
 # Решение
+counter = 0
+mount = int(input())
+for i in range(mount):
+    zakaz = int(input())
+    if zakaz % 2 == 0:
+        counter = counter + zakaz
+print(f"Сумма четных: {counter}")

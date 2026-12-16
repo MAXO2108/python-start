@@ -32,3 +32,8 @@
 #   Всего шагов: 0
 
 # Решение
+art = 0
+for i in range(7):
+    hod = int(input())
+    art = art + hod
+print(f"Всего шагов: {art}")

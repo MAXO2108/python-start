@@ -35,3 +35,10 @@
 #   Контакт: нет контактов
 
 # Решение
+nik = input()
+city = input()
+fon = input()
+pot = input()
+print(f"Ник: {nik or 'аноним'}")
+print(f"Город: {city or 'не указан'}")
+print(f"Контакт: {fon or pot or 'нет контактов'}")

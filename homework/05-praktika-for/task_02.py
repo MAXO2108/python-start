@@ -30,3 +30,9 @@
 #   Итого в 1 раз
 
 # Решение
+counter = 1
+mount = int(input())
+for i in range(mount):
+    price = int(input())
+    counter = counter * price
+print(f"Итого в {counter} раз")

@@ -28,3 +28,7 @@
 #   Телефон для связи: не указан
 
 # Решение
+mob = int(input())
+dom = int(input())
+fon = int(input())
+print(f"Телефон для связи: {mob or dom or fon}")

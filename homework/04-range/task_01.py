@@ -26,3 +26,5 @@
 #   
 
 # Решение
+mount = int(input())
+print(*range(2, mount + 1, 2))

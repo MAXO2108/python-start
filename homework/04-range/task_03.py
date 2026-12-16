@@ -32,3 +32,7 @@
 #   [10, 20, 30]
 
 # Решение
+start = int(input())
+gran = int(input())
+hod = int(input())
+print(list(range(start, gran, hod)))

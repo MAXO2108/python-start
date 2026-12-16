@@ -31,3 +31,6 @@
 #   0
 
 # Решение
+mount = int(input())
+for i in range(mount, -1, -3):
+    print(i)

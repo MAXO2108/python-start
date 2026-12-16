@@ -26,3 +26,8 @@
 #   
 
 # Решение
+counter = ""
+word = input()
+for i in word:
+    counter = counter + i * 2
+print(counter)
