@@ -35,3 +35,9 @@
 #     Итого: 999 руб.
 
 # Решение
+counter = 0
+mount = int(input("Число покупок: "))
+for i in range(mount):
+    price = int(input("Цена покупки, руб.: "))
+    counter = counter + price
+print(f"Итого: {counter} руб.")
