@@ -33,3 +33,8 @@
 #     10! = 3628800
 
 # Решение
+counter = 1
+vod = int(input("Число n: "))
+for i in range(1, vod + 1):
+    counter = counter * i
+print(f"{vod}!: {counter}")

@@ -27,3 +27,10 @@
 #     Дороже порога: 6
 
 # Решение
+counter = 0
+art = [120, 80, 450, 45, 990, 300]
+por = int(input("Порог цены, руб: "))
+for i in art:
+    if i > por:
+        counter = counter + 1
+print(f"Дороже порога: {counter}")

@@ -26,3 +26,8 @@
 #   Сумма: 165
 
 # Решение
+counter = 0
+vod = int(input())
+for i in range(3, vod + 1, 3):
+    counter = counter + i
+print(f"Сумма: {counter}")

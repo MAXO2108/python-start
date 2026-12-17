@@ -26,3 +26,8 @@
 #   В наличии: 1
 
 # Решение
+mount = int(input())
+if mount:
+    print(f"В наличии: {mount}")
+else:
+    print("Товар закончился")

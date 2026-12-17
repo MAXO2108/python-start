@@ -30,3 +30,10 @@
 #   
 
 # Решение
+mount = int(input())
+for i in range(mount):
+    vod = input()
+    aud = vod[-3: ]
+    start = vod[0: 5]
+    end = vod[6: 11]
+    print(f"ауд.{aud}: начало {start}, конец {end}")

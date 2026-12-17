@@ -38,3 +38,9 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+art = []
+for i in range(5):
+    sudi = int(input()) 
+    art.append(sudi)
+art = art[1: -1]
+print(f"Итоговая оценка: {sum(art) / len(art):.2f}")

@@ -33,3 +33,9 @@
 #   Сумма: 500
 
 # Решение
+counter = 0
+pricec = [120, 80, 450, 45, 990, 300, 75]
+for i in pricec[0: : 2]:
+    counter = counter + i
+    print(i)
+print(f"Сумма: {counter}")

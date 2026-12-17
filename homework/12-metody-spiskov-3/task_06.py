@@ -43,3 +43,12 @@
 #   ['а', 'в']
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    num = input()
+    art.append(num)
+start = int(input())
+stop = int(input())
+del art[start - 1: stop]
+print(art)

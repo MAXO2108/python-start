@@ -39,3 +39,16 @@
 #   Всего: 1
 
 # Решение
+art = []
+mount = int(input())
+for i in range(mount):
+    arta = int(input())
+    art.append(arta)
+art2 = []
+mount = int(input())
+for i in range(mount):
+    arta = int(input())
+    art2.append(arta)
+art.extend(art2)
+print(art)
+print(f"Всего: {len(art)}")
