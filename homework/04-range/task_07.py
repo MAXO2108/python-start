@@ -32,3 +32,14 @@
 #   Всего: 8 км
 
 # Решение
+first_day_distance = int(input())
+daily_increment = int(input())
+training_days = int(input())
+
+last_day_distance = first_day_distance + daily_increment * (training_days - 1)
+stop_value = last_day_distance + (1 if daily_increment >= 0 else -1)
+
+daily_distances = range(first_day_distance, stop_value, daily_increment)
+total_distance = sum(daily_distances)
+
+print(f"Всего: {total_distance} км")
