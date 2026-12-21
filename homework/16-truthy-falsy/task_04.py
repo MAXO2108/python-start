@@ -28,3 +28,14 @@
 #   Не заполнено: почта
 
 # Решение
+user_name = input().strip()
+user_email = input().strip()
+
+if not user_name:
+    print("Не заполнено: имя")
+
+if not user_email:
+    print("Не заполнено: почта")
+
+if user_name and user_email:
+    print("Форма заполнена")
