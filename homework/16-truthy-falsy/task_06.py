@@ -33,3 +33,12 @@
 #   Закончилось позиций: 0
 
 # Решение
+items_count = int(input())
+out_of_stock_count = 0
+
+for _ in range(items_count):
+    item_stock = int(input())
+    if item_stock == 0:
+        out_of_stock_count += 1
+
+print(f"Закончилось позиций: {out_of_stock_count}")
