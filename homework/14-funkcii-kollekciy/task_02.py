@@ -32,3 +32,8 @@
 #   
 
 # Решение
+records_count = int(input())
+log_records = [input() for _ in range(records_count)]
+
+for record in reversed(log_records):
+    print(record)
