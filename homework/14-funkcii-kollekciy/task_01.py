@@ -32,3 +32,8 @@
 #   
 
 # Решение
+n = int(input())
+customers = [input() for _ in range(n)]
+
+for i, name in enumerate(customers, start=1):
+    print(f"{i}. {name}")
