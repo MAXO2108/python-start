@@ -35,3 +35,10 @@
 #   Дней теплее среднего: 0
 
 # Решение
+n = int(input())
+temps = [float(input()) for _ in range(n)]
+
+avg = sum(temps) / n
+count = sum(1 for t in temps if t > avg)
+
+print(count)
