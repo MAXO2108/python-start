@@ -26,3 +26,9 @@
 #   Комментарий: 0
 
 # Решение
+order_comment = input().strip()
+
+if order_comment:
+    print(f"Комментарий: {order_comment}")
+else:
+    print("Без комментария")
