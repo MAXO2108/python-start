@@ -41,3 +41,11 @@
 #   Дней роста: 0
 
 # Решение
+sales = [int(input()) for _ in range(6)]
+growth_days = 0
+
+for index in range(1, len(sales)):
+    if sales[index] > sales[index - 1]:
+        growth_days += 1
+
+print(f"Дней роста: {growth_days}")
