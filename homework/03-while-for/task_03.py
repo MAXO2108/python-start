@@ -27,3 +27,11 @@
 #     Цифр: 7
 
 # Решение
+number = int(input())
+digits_count = 0
+
+while number > 0:
+    digits_count += 1
+    number //= 10
+
+print(f"Цифр: {digits_count}")
