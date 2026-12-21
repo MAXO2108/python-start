@@ -48,3 +48,18 @@
 #     Попытки закончились
 
 # Решение
+secret_number = 37
+max_attempts = 5
+
+for attempt_number in range(1, max_attempts + 1):
+    guess = int(input())
+
+    if guess < secret_number:
+        print("Больше")
+    elif guess > secret_number:
+        print("Меньше")
+    else:
+        print(f"Угадано с попытки {attempt_number}")
+        break
+else:
+    print("Попытки закончились")
