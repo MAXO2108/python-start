@@ -27,3 +27,12 @@
 #     Сумма цифр: 3
 
 # Решение
+order_number = int(input())
+digits_sum = 0
+
+while order_number > 0:
+    last_digit = order_number % 10
+    digits_sum += last_digit
+    order_number //= 10
+
+print(f"Сумма цифр: {digits_sum}")
