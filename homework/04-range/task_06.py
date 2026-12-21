@@ -29,3 +29,10 @@
 #   Отметок: 0
 
 # Решение
+distance_meters = int(input())
+step_meters = 500
+
+marks = list(range(step_meters, distance_meters + 1, step_meters))
+
+print(marks)
+print(f"Отметок: {len(marks)}")
