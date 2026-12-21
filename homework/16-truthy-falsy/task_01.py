@@ -29,3 +29,10 @@
 #   Очередь пуста
 
 # Решение
+n = int(input())
+queue = [input() for _ in range(n)]
+
+if queue:
+    print(f"Первым обслужат: {queue[0]}")
+else:
+    print("Очередь пуста")
