@@ -35,3 +35,12 @@
 #   Все ответы пустые
 
 # Решение
+questions_count = int(input())
+
+for question_number in range(1, questions_count + 1):
+    answer = input().strip()
+    if answer:
+        print(f"Первый ответ: №{question_number}, {answer}")
+        break
+else:
+    print("Все ответы пустые")
