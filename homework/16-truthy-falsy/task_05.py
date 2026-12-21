@@ -28,3 +28,12 @@
 #   Заполнено: 0
 
 # Решение
+lines_count = int(input())
+filled_lines_count = 0
+
+for _ in range(lines_count):
+    current_line = input().strip()
+    if current_line:
+        filled_lines_count += 1
+
+print(f"Заполнено: {filled_lines_count}")
