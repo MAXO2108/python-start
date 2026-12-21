@@ -30,3 +30,10 @@
 #   Обычная очередь
 
 # Решение
+n = int(input())
+orders = [input() for _ in range(n)]
+
+if orders and orders[0] == "срочно":
+    print("Начать со срочного")
+else:
+    print("Обычная очередь")
